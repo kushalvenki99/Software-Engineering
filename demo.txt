@@ -1,1 +1,1 @@
-Version control is process of managing code
+git is a local repository
