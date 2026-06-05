@@ -1,1 +1,2 @@
 git is a local repository
+github is a remote repository
